@@ -1,0 +1,5 @@
+Dear {name},
+
+Thank you for joining our {course} course. Classes start next week.
+
+Best regards
